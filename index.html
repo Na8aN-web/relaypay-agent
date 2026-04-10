@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RelayPay Support</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <header>
+    <img src="/logo.png" alt="RelayPay" style="height: 36px; width: auto;" />
+    <div class="header-right">Customer Support</div>
+  </header>
+
+  <main>
+    <div class="support-card">
+
+      <div class="card-header">
+        <h1>How can we help you?</h1>
+        <p>Speak with our AI support agent for instant help with payments, invoicing, and account queries.</p>
+      </div>
+
+      <div class="status-row">
+        <div class="status-dot idle" id="status-dot"></div>
+        <span id="status-text">Ready to connect</span>
+      </div>
+
+      <div class="mic-container">
+        <button class="mic-btn" id="mic-btn" aria-label="Start voice call">
+          <!-- Microphone icon -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 1a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0V5a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v6a2 2 0 0 0 4 0V5a2 2 0 0 0-2-2zm-1 14.93V20H9v2h6v-2h-2v-2.07A7 7 0 0 0 19 11h-2a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.93z"/>
+          </svg>
+        </button>
+        <span class="mic-label" id="mic-label">Tap to speak</span>
+      </div>
+
+      <div class="info-row">
+        <div class="info-item">
+          <div class="info-label">Duration</div>
+          <div class="info-value" id="call-duration">—</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Agent</div>
+          <div class="info-value">Alice</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Status</div>
+          <div class="info-value" id="call-status-text">Offline</div>
+        </div>
+      </div>
+
+      <div class="transcript-box" id="transcript-box"></div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 RelayPay. All rights reserved. &nbsp;|&nbsp;
+    <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+    <a href="#">Terms of Service</a>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
